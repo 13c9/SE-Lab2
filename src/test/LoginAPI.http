@@ -1,0 +1,23 @@
+### 测试应用是否启动
+GET http://localhost:8080/api/hello
+
+### 测试登录接口（正确密码）
+POST http://localhost:8080/api/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "123456"
+}
+
+### 测试登录接口（错误密码）
+POST http://localhost:8080/api/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong"
+}
+
+### 测试获取用户信息
+GET http://localhost:8080/api/user
